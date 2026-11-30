@@ -73,4 +73,11 @@
   <img src="https://streak-stats.demolab.com?user=Pushpgarg&theme=tokyonight&hide_border=true" alt="GitHub streak"/>
 </p>
 
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Pushpgarg/Pushpgarg/output/github-snake-dark.svg"/>
+    <img src="https://raw.githubusercontent.com/Pushpgarg/Pushpgarg/output/github-snake.svg" alt="Contribution snake"/>
+  </picture>
+</p>
+
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:06b6d4,50:1e3a8a,100:0f172a&height=110&section=footer" width="100%"/>
